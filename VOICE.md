@@ -94,3 +94,4 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 65. "we do love working on grok bot, but cursor isn't going anywhere! lots of improvements are coming to both, our teams are cooking" (X, 2026)
 66. "depends on the skill. if it’s updating something that’s stale it’s fine, otherwise i will make it run an eval first" (X, 2026)
 67. "your prompts should feel a little delusional" (X, 2026)
+68. "it’s kind of a cheat code to sprinkle in “empirical(ly)” into your prompts" (X, 2026)

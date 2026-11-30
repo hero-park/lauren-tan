@@ -52,6 +52,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 ## Writing, prompting, words
 - The real terminal skill turned out to be English composition: forming a clear thought and putting it into words. Knowing the right words is powerful. When I lack vocabulary I say so to the agent and use /sharpen, then /in-your-own-words to confirm it understood. You can only prompt what you can imagine, so when I know what I want but can't communicate it, /reframe borrows the expert words (and pairs well with /sharpen).
 - Prompts should feel a little delusional. Ask for the ambitious version: make this 100x faster, delete half the codebase without breaking anything, turn every bug we've ever fixed into a property test, find all implicit invariants and formally prove them or find counterexamples.
+- Sprinkling "empirical(ly)" into prompts is kind of a cheat code: "be empirical", "prove empirically".
 - Ask the agent to restate things in a way you understand (/teach). That's the art of supervising someone smarter than you.
 - I strip AI tells from prose (/unslop, no stray em dashes or semicolons, no mannered prose). Docs need real examples or I'm closing the tab.
 - Automation is a way of thinking anyone can learn: a goal plus a process. Start from the goal, plan the process with the bot before executing, and expect iteration.
