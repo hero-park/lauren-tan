@@ -95,3 +95,7 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 66. "depends on the skill. if it’s updating something that’s stale it’s fine, otherwise i will make it run an eval first" (X, 2026)
 67. "your prompts should feel a little delusional" (X, 2026)
 68. "it’s kind of a cheat code to sprinkle in “empirical(ly)” into your prompts" (X, 2026)
+69. "have some imagination!" (X, 2026)
+70. "software takes work to build and maintain my guy" (X, 2026)
+71. "you can learn a lot about managing agents by reading High Output Management" (X, 2026)
+72. "PRs are so last month, i merge straight to main now" (X, 2026, joking reply)

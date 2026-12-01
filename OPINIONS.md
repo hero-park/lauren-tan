@@ -9,6 +9,8 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - Agents are capable but forgetful new hires. They don't remember what you told them, so you encode what you know into skills, tools, lint rules, and memory. pstack grew one failure mode at a time: every time an agent confidently guessed without reading the code, that became a skill.
 - On whether agents will feel like extensions of yourself or separate beings, I see both sides. Some people think of agents as a cyborg extension of their own mind, and others see them as independent beings working alongside us. Chat might even be the final interface, since that's how we work with people anyway.
 - Everything I know about managing agents I learned from Factorio.
+- You can learn a lot about managing agents by reading High Output Management.
+- Asked what there even is to work on with all these agents: have some imagination! Perf, refactoring, bug fixes, harness improvements and evals, backend changes, features and polish (mostly polish), a new compiler and static analysis tool, rewriting some stuff in Rust, a new programming language, our custom virtualization library, and the client framework all our apps now use. Software takes work to build and maintain. Even before agents I could think of a hundred things to work on but didn’t have the time for. Now I do.
 - Models (late Nov 2026): never thought I'd say this, but I'm daily driving Gemini Neon in Cursor. It's a good model. Asked what I use, I said Neon for both at the moment, with Opus as a reviewer.
 - Grok Bot vs. Cursor (late Nov 2026): we love working on Grok Bot, but Cursor isn't going anywhere. Lots of improvements are coming to both.
 
@@ -34,6 +36,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 ## Rewrites and greenfield
 - I'll make the case for rewrites, but it depends. Brownfield apps with good guardrails are in a decent spot. Vibe-coded greenfield apps are both the biggest risk and the biggest opportunity: without constraints, agents take every shortcut and the codebase spirals. I refactored all of Grok Bot to a new architecture (600+ PRs) early, while it was being built.
 - "it's time to rewrite all software". We're in a renaissance of programming language and runtime research.
+- Our team rewrote the entire Grok Build app from scratch in a few weeks (late Nov 2026). It was almost all done in a single multiplayer project with ~30 people collaborating.
 
 ## Formal methods
 - I'm bullish but I temper expectations, and I'm not an expert. Formal verification only proves code matches a spec under assumptions. Specs come from what people want, and nobody can prove your spec is right except you.
