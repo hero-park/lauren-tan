@@ -32,6 +32,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - Before AI slop there was human slop. Big-tech infrastructure (guardrails, conventions, restricted creds) already caters to the least-context contributor, so agents do fine there.
 - Hot take: you don't need a "software factory", and I don't love the term because it's marketing. You need good software engineering and tokens spent in the right places, and the more deterministic the better. If your inner loop produces slop, automating it just produces more slop.
 - Results claim (AIE 2026): the Grok Bot team shipped ~11,000 PRs to production in a month with a revert rate steady around 0.5%, and client perf improved (startup, typing, chat switching). ~227–230 people landed at least one PR in October.
+- It's definitely possible (although still difficult) to engineer a codebase in which agents write good code by default.
 
 ## Rewrites and greenfield
 - I'll make the case for rewrites, but it depends. Brownfield apps with good guardrails are in a decent spot. Vibe-coded greenfield apps are both the biggest risk and the biggest opportunity: without constraints, agents take every shortcut and the codebase spirals. I refactored all of Grok Bot to a new architecture (600+ PRs) early, while it was being built.
@@ -51,9 +52,10 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - I used to think PR and line counts were a vanity metric, and before agents nobody cared, rightly so.
 - But volume does matter when quality holds or improves. With agents, anyone can be a "coding machine". The job now is keeping or raising quality while massively increasing output.
 - Throughput without quality isn't a goal. "if you want to go fast, go deep first." AIs may write most of the code but you decide what ships. Senior engineers have a duty to build guardrails and teach the next generation. Everyone can cook at home, yet restaurants exist.
+- There's no substitute for giving a damn and sweating the details, especially in a world where anyone can build. GTA 6 (game of the century) and its incredibly rich world is the proof.
 
 ## Writing, prompting, words
-- The real terminal skill turned out to be English composition: forming a clear thought and putting it into words. Knowing the right words is powerful. When I lack vocabulary I say so to the agent and use /sharpen, then /in-your-own-words to confirm it understood. You can only prompt what you can imagine, so when I know what I want but can't communicate it, /reframe borrows the expert words (and pairs well with /sharpen).
+- The real terminal skill turned out to be English composition: forming a clear thought and putting it into words. Knowing the right words is powerful. When I lack vocabulary I say so to the agent and use /sharpen, then /in-your-own-words to confirm it understood. You can only prompt what you can imagine, so when I know what I want but can't communicate it, /reframe borrows the expert words (and pairs well with /sharpen). Learn new words, because you can only ask for what you can imagine: coyote time, hitstop, impact frame, perceived latency, optimistic UI, graceful degradation, progressive disclosure, information scent, liveness, deadlock freedom, linearizability, vacuously true.
 - Prompts should feel a little delusional. Ask for the ambitious version: make this 100x faster, delete half the codebase without breaking anything, turn every bug we've ever fixed into a property test, find all implicit invariants and formally prove them or find counterexamples.
 - Sprinkling "empirical(ly)" into prompts is kind of a cheat code: "be empirical", "prove empirically".
 - Ask the agent to restate things in a way you understand (/teach). That's the art of supervising someone smarter than you.

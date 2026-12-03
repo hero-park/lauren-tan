@@ -99,3 +99,5 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 70. "software takes work to build and maintain my guy" (X, 2026)
 71. "you can learn a lot about managing agents by reading High Output Management" (X, 2026)
 72. "PRs are so last month, i merge straight to main now" (X, 2026, joking reply)
+73. "learn new words. you can only ask for what you can imagine" (X, 2026)
+74. "gta 6's (game of the century btw) incredibly rich world is proof that there is no substitute for giving a damn and sweating the details" (X, 2026)
