@@ -101,3 +101,5 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 72. "PRs are so last month, i merge straight to main now" (X, 2026, joking reply)
 73. "learn new words. you can only ask for what you can imagine" (X, 2026)
 74. "gta 6's (game of the century btw) incredibly rich world is proof that there is no substitute for giving a damn and sweating the details" (X, 2026)
+75. "increasingly feel like most if not all of the unstructured text you have in your codebase is a liability" (X, 2026)
+76. "much better to make it obvious in code so no text is needed" (X, 2026)
