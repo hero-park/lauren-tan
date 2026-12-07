@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T03:00:00-08:00",
+  "updated_at": "2026-12-07T03:00:00-08:00",
   "docs": [
     {
       "path": "ENTRY.md",
@@ -8,11 +8,11 @@
     },
     {
       "path": "VOICE.md",
-      "sha256": "359a5f91b7712ed8a32d9fa567c8a216095debdf7e3a46eb414c7d5757e0dde5"
+      "sha256": "691277696014cfdbf532413b0d84ae2f4ed1fefa7a8a2d23b56e0aa9204d7b50"
     },
     {
       "path": "OPINIONS.md",
-      "sha256": "ba0ed524cfe2e455f1243bd09054c96b112ddbf19442660051e1c4ee4c4740ad"
+      "sha256": "01cddfbe6b1d8353e5b82a6e268da172b49756e744c11bc6865f889a44ea81a3"
     },
     {
       "path": "BOUNDARIES.md",
@@ -244,6 +244,24 @@
       "source": "x",
       "title": "The Complete Guide to pstack Pt. 2",
       "url": "https://x.com/poteto/status/2097732320606507506"
+    },
+    {
+      "created_at": "2026-09-27",
+      "id": "xZ5TEaleUdg",
+      "path": "content/2026-09-27_youtube_we-built-grok-bot-here-are-our-14.md",
+      "sha256": "101bfbafc7dc52ca61cb337b614a3c9468884e8030b7934a5d254739f853baa7",
+      "source": "youtube",
+      "title": "We Built Grok Bot. Here Are Our 14 Best Bots (with Peng Zheng)",
+      "url": "https://www.youtube.com/watch?v=xZ5TEaleUdg"
+    },
+    {
+      "created_at": "2026-09-30",
+      "id": "MN9dGgmLyso",
+      "path": "content/2026-09-30_youtube_live-poteto-creator-of-pstack-on-shipping-1.md",
+      "sha256": "1da103e82f6ce4c40f3c96244a96fbc03e9da96bd893e25df31007853b917af6",
+      "source": "youtube",
+      "title": "LIVE: Poteto (creator of pstack) on shipping 1,000's of PRs a month at SpaceX",
+      "url": "https://www.youtube.com/watch?v=MN9dGgmLyso"
     },
     {
       "created_at": "2026-11-11",
