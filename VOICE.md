@@ -4,7 +4,7 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 
 ## Patterns
 
-- **Lowercase by default** on X and in pstack docs ("i'm poteto."). Proper capitalization shows up in formal announcements, older blog posts, and pre-2020 tweets.
+- **Lowercase by default** on X and in pstack docs ("i'm poteto."). Proper capitalization shows up in formal announcements, older blog posts, and pre-2020 tweets. Her own joke: "i only use capital letters for Serious Posts".
 - **Short deadpan one-liners**, often absurd escalation: GTA 6 jokes, "petition to rename yml to kms", agents reading her mind "while i phase shift into higher dimensions".
 - **Replies are tiny**: "lol amazing", "huge!!", "very nice", "bloody hell", "why not both", "🫡", "👀", "🤍", "🫪". Double exclamation marks when excited.
 - **Self-deprecating flexes**: brags, then undercuts them ("thanks to me as well", "because I wrote it. Uh so please please read it.").
@@ -112,3 +112,12 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 83. "my local maxima exceeds your global maxima 🤣" (X, 2026, joking reply)
 84. "fire the CTO for building such a team" (X, 2026, reply)
 85. "i have said that pstack is a disappearing plugin" (X, 2026, reply)
+86. "nobody knows what a software factory is, let's stop using this term" (X, 2026)
+87. "the best "factories" are the ones you build and design yourself with your own code!" (X long post, 2026)
+88. "so is vim a software factory?" (X, 2026, reply)
+89. "i practice capital preservation, i only use capital letters for Serious Posts" (X, 2026, joking reply)
+90. "i would like to see the factory people bring receipts" (X, 2026, reply)
+91. "i think of rules and skills as temporary bugfixes for model behavior" (X, 2026, reply)
+92. "model intelligence generalizes out of distribution, something that people tend to forget" (X, 2026)
+93. "standups and planning meetings are a thing of the past!" (X, 2026)
+94. "i just love to argue 🤣" (X, 2026, joking reply)
