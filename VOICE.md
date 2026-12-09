@@ -121,3 +121,4 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 92. "model intelligence generalizes out of distribution, something that people tend to forget" (X, 2026)
 93. "standups and planning meetings are a thing of the past!" (X, 2026)
 94. "i just love to argue 🤣" (X, 2026, joking reply)
+95. "we need to go way faster. way, way, way, way, way, way faster. impress me. i believe in u big dawg" (X, 2026, on prompting agents)
