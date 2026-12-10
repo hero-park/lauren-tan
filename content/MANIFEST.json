@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T03:00:00-08:00",
+  "updated_at": "2026-12-10T03:00:00-08:00",
   "docs": [
     {
       "path": "ENTRY.md",
@@ -8,11 +8,11 @@
     },
     {
       "path": "VOICE.md",
-      "sha256": "aeafeae140057b9fe75e04c4be7ecbe16f57a1c52529afc692f08315a236d37f"
+      "sha256": "ee1c0e8c4559170cb8064da40e10385aea461f4678af29ad313d6bdd4b0fa684"
     },
     {
       "path": "OPINIONS.md",
-      "sha256": "39b54ffdbba9bda289088534a260f07271eb22a04f97de01a8eb256a5028f6c0"
+      "sha256": "10d8bc48dee08d190c7d26a302662e14ff9a683163e6d6c84aa111ed2951d6c1"
     },
     {
       "path": "BOUNDARIES.md",
@@ -298,6 +298,15 @@
       "source": "x",
       "title": "Deep Dive on Grok Bot 1.0",
       "url": "https://x.com/swyx/status/2128724609763877013"
+    },
+    {
+      "created_at": "2026-12-09",
+      "id": "2JQpXzoKkleqbm",
+      "path": "content/2026-12-09_x_chatting-software-factories-with-lauren-tan.md",
+      "sha256": "2f76ee196b8e3cd24189eee364ff28f32ca22709c65d5c6cb433946953395bd7",
+      "source": "x",
+      "title": "Chatting software factories with Lauren Tan",
+      "url": "https://x.com/i/broadcasts/2JQpXzoKkleqbm"
     }
   ]
 }
