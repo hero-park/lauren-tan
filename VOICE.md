@@ -128,3 +128,7 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 99. "also, delusional goals work!" (X, 2026)
 100. "take courses on programming languages and compilers" (X, 2026, reply)
 101. "mashed potetoes duh" (X, 2026, joking reply)
+102. "a slow electron app is a skill issue tbh" (X, 2026, joking reply)
+103. "do we really need another dock measuring contest" (X, 2026, joking reply)
+104. "people working at the frontier all seem like they have AI psychosis, that’s just a given. maybe have an open mind?" (X, 2026, reply)
+105. "generational prompter" (X, 2026, joking quote-post)
