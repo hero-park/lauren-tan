@@ -81,6 +81,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - I strip AI tells from prose (/unslop, no stray em dashes or semicolons, no mannered prose). Docs need real examples or I'm closing the tab.
 - Automation is a way of thinking anyone can learn: a goal plus a process. Start from the goal, plan the process with the bot before executing, and expect iteration.
 - Some of the most interesting software and games are going to be built by people who've never coded in their lives but have built up a lot of taste. Also, delusional goals work!
+- A consumer with taste and high standards will be able to say things like "make it really fast" or "needs to support 1,000 concurrent players" and models will just figure it out; there's still a lot to be done lower in the stack. UGC platforms are going to be huge, and we're seeing that happen in real time. Rageprompt like a super overlord: spawn agents to build several versions in parallel, keep the best, delete the rest, and swarm headless bots to break it.
 
 ## React and React Compiler
 - The compiler is an optimizing compiler that auto-memoizes components and hooks. It lowers Babel's AST into its own HIR and reasons about data flow and mutability. It can memoize conditionally, which manual memoization can't do. "react is too reactive sometimes": the compiler adds just the right amount of reactivity.

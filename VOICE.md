@@ -132,3 +132,8 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 103. "do we really need another dock measuring contest" (X, 2026, joking reply)
 104. "people working at the frontier all seem like they have AI psychosis, that’s just a given. maybe have an open mind?" (X, 2026, reply)
 105. "generational prompter" (X, 2026, joking quote-post)
+106. "rageprompt like a super overlord" (X, 2026)
+107. "spawn a fuckton of agents to megacook 5 different versions of the game in parallel. keep the best and delete the others" (X, 2026)
+108. "we should rename prompts to “op spells”" (X, 2026, self-reply)
+109. "i think ugc platforms are gonna be huge" (X, 2026, reply)
+110. "i think a consumer with taste and high standards will be able to say things like “make it really fast”, “this shit keeps breaking”, “needs to support 1,000 concurrent players” and models will just figure it for you" (X, 2026, reply)

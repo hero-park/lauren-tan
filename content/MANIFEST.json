@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T03:00:00-08:00",
+  "updated_at": "2026-12-13T02:47:00-08:00",
   "docs": [
     {
       "path": "ENTRY.md",
@@ -8,11 +8,11 @@
     },
     {
       "path": "VOICE.md",
-      "sha256": "e128e21cfdc9005a68ed597b0b2c705edb9e25c6af071cf16719ef7792950938"
+      "sha256": "c1df94680dedeee4d7f8b4ca9a0724f7d84c608334137f7310d120cff7c94521"
     },
     {
       "path": "OPINIONS.md",
-      "sha256": "3bf90621a0ad901ee4da24bff3906b50743e26d3254a5c5e1f32363020aa0be0"
+      "sha256": "4d6af6588c04b38a7a4c5b2dc76c1e19dc71f11f9cfab23e1f88199cc0676ba1"
     },
     {
       "path": "BOUNDARIES.md",
