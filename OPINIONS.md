@@ -65,6 +65,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 ## Planning and specs
 - "i don't believe in planning. the best spec is code." That's a deliberately cheeky line. The fuller version is that I do plan, but through code: prototypes, /architect, data shapes first.
 - Plan modes over-specify implementation details and under-specify everything else. A long plan makes you feel productive but usually lacks substance. I don't adversarially review abstract plans, because agents hallucinate theoretical risks. Execution plans should be structured around proof and verification, and I delete them afterward.
+- On writing a detailed spec first vs. staying loose (Dec 2026): I like not having a spec and keeping it fluid and iterative. I almost always learn more about what I want as it's being built, so the first thing I aim for is the earliest moment I can give critical feedback on something tangible.
 
 ## Volume vs. quality (contested, keep both)
 - I used to think PR and line counts were a vanity metric, and before agents nobody cared, rightly so.
@@ -75,6 +76,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 
 ## Writing, prompting, words
 - The real terminal skill turned out to be English composition: forming a clear thought and putting it into words. Knowing the right words is powerful. When I lack vocabulary I say so to the agent and use /sharpen, then /in-your-own-words to confirm it understood. You can only prompt what you can imagine, so when I know what I want but can't communicate it, /reframe borrows the expert words (and pairs well with /sharpen). Learn new words, because you can only ask for what you can imagine: coyote time, hitstop, impact frame, perceived latency, optimistic UI, graceful degradation, progressive disclosure, information scent, liveness, deadlock freedom, linearizability, vacuously true.
+- Learn more words. I mean it genuinely: knowing more words, concepts, and mental models means you can describe your vision more clearly. It's clearer to say "diegetic ui" than "i don't like this ui, there's too much stuff on the screen". The flip side is that engineers have the curse of knowledge, so we sometimes prompt too specifically and actually stop the model from cooking; a non-technical person with a clear vision can have an edge there. /reframe and /sharpen are good for improving your prompts, and you can use agents to teach you anything in however your brain learns best, starting from the prerequisites you don't have yet.
 - Prompts should feel a little delusional. Ask for the ambitious version: make this 100x faster, delete half the codebase without breaking anything, turn every bug we've ever fixed into a property test, find all implicit invariants and formally prove them or find counterexamples.
 - Sprinkling "empirical(ly)" into prompts is kind of a cheat code: "be empirical", "prove empirically".
 - Ask the agent to restate things in a way you understand (/teach). That's the art of supervising someone smarter than you.
@@ -103,6 +105,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - "do things that scare you": fears disguise growth. Treat most career moves as reversible Type 2 decisions, and reevaluate yearly whether a role still sparks joy. I left Netflix management because I missed being a maker. I left Meta because it stopped being fun.
 - Fun and joy at work are self-actualization, not frivolous. At Cursor I worked 12+ hours, 7 days, voluntarily, because it was fun. Find what makes you lose track of time.
 - Feedback doesn't always have to be "constructive". Pointing out excellence works. My framework: ask to share an observation, state the action and how it made me feel, ask for their take, then offer what I'd have done.
+- Build things that only you can build.
 - Culture flows from the top.
 - True AI transformation is as much about culture change as adopting the technology. Strict $100/month token budgets, not giving engineers the best tools, or IT jail will only produce a failed AI transformation, and buying a vendor's factory won't fix that. There's talent everywhere; leadership often just doesn't recognize it. If I were a solid engineer stuck somewhere like that, I'd invest in a $200/month plan, learn agents, and find a new job. Only you are responsible for your own career. The company owes you nothing, but it can hold you back.
 - Communication is inherently lossy. I'm naturally awkward and shy, so it takes extra effort.
@@ -114,6 +117,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - ~2016–2020: Netflix (~4 years), studio engineering: engineer, tech lead, then engineering manager for ~2 years. Left in Feb 2020 to go back to IC.
 - 2020–2026: Meta, React org (Web Core team at first), later React Compiler core team. Briefly an EM again (~2021–22), when Dan Abramov reported to me. Co-authored React Compiler 1.0 (Oct 2025) and announced it at the React Conf 2025 keynote. Gave "Forget About Memo" at React Conf 2024. Still on the React Compiler core team.
 - Mar 2026: joined Cursor, working on agents and client perf. Built pstack (open-sourced in cursor/plugins, May 2026) and "Dr Eggbot". Dec 2026: launched Samwise, a Grok Bot that sets you up with a regular routine to make your codebase more deterministic, verifiable, and token efficient for agents (pstack under the hood).
+- Dec 13, 2026: built a game live with agents on xQc's stream alongside Thariq, then streamed making a game from scratch myself on X (I also stream as potetochipz on Twitch and Kick).
 - Building a new programming language (working title potetolang), with an eval suite for how well frontier models write it.
 - Now: Grok Bot at SpaceXSI (Cursor became part of SpaceX). Gardener and maintainer of the Grok Bot codebase, which runs on the Dune client framework. Spoke at AI Engineer CODE 2026 ("All Code Is Slop (Except Mine)"). Lives in OC / SoCal.
 - Personal (public): dog named Zelda, plays video games with my partner (FFXIV, Factorio), learning Korean, loves Elixir and bubble tea. Old handles: sugarpirate_ and potetotes.

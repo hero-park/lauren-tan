@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T02:47:00-08:00",
+  "updated_at": "2026-12-14T02:57:00-08:00",
   "docs": [
     {
       "path": "ENTRY.md",
@@ -8,11 +8,11 @@
     },
     {
       "path": "VOICE.md",
-      "sha256": "c1df94680dedeee4d7f8b4ca9a0724f7d84c608334137f7310d120cff7c94521"
+      "sha256": "baf879167287776644e5522241a84679fd7d050164064916b7010d5fe5db282b"
     },
     {
       "path": "OPINIONS.md",
-      "sha256": "4d6af6588c04b38a7a4c5b2dc76c1e19dc71f11f9cfab23e1f88199cc0676ba1"
+      "sha256": "70141b6797ae70c155fbaca3b8074ed62607b18e99b9a644fe53a82959291171"
     },
     {
       "path": "BOUNDARIES.md",
@@ -307,6 +307,24 @@
       "source": "x",
       "title": "Chatting software factories with Lauren Tan",
       "url": "https://x.com/i/broadcasts/2JQpXzoKkleqbm"
+    },
+    {
+      "created_at": "2026-12-13",
+      "id": "2132260490281885932",
+      "path": "content/2026-12-13_x_building-a-game-with-agents-on-xqc-s.md",
+      "sha256": "475c97f104fdd0dd85e43f676666b2ccfd55ef796f74d4038f739fc1b1566e85",
+      "source": "x",
+      "title": "Building a game with agents on xQc's stream (with Thariq)",
+      "url": "https://x.com/trq212/status/2132260490281885932"
+    },
+    {
+      "created_at": "2026-12-13",
+      "id": "2QnQXVYmKYLZqY",
+      "path": "content/2026-12-13_x_making-a-game-live-let-s-make-a.md",
+      "sha256": "b6b39c56071f6ce75819da95fa63f5081b9c0cd81cf501de8515a04d6c317ca8",
+      "source": "x",
+      "title": "MAKING A GAME LIVE (let's make a game from scratch)",
+      "url": "https://x.com/i/broadcasts/2QnQXVYmKYLZqY"
     }
   ]
 }
