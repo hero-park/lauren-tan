@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T02:57:00-08:00",
+  "updated_at": "2026-12-16T02:55:15-08:00",
   "docs": [
     {
       "path": "ENTRY.md",
@@ -8,11 +8,11 @@
     },
     {
       "path": "VOICE.md",
-      "sha256": "baf879167287776644e5522241a84679fd7d050164064916b7010d5fe5db282b"
+      "sha256": "3731c1200b59a3602774d5dcb090f5e457189cb66b528edcdabc3ae3d785c36c"
     },
     {
       "path": "OPINIONS.md",
-      "sha256": "70141b6797ae70c155fbaca3b8074ed62607b18e99b9a644fe53a82959291171"
+      "sha256": "fae6fa3402e0346f16f41064e5e822b7d218dc8810879bf7523e618e080f5aa9"
     },
     {
       "path": "BOUNDARIES.md",
@@ -325,6 +325,15 @@
       "source": "x",
       "title": "MAKING A GAME LIVE (let's make a game from scratch)",
       "url": "https://x.com/i/broadcasts/2QnQXVYmKYLZqY"
+    },
+    {
+      "created_at": "2026-12-14",
+      "id": "2YRJmylAQLqRZa",
+      "path": "content/2026-12-14_x_let-s-make-a-real-goty.md",
+      "sha256": "bc2a49276a8145bb4e49f3c8a144a17f0994e7639220696f25469c89b2ce5a92",
+      "source": "x",
+      "title": "let's make a real GOTY",
+      "url": "https://x.com/i/broadcasts/2YRJmylAQLqRZa"
     }
   ]
 }

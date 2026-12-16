@@ -145,3 +145,6 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 116. "you can use agents to teach you anything in however your brain learns best, starting from the prerequisites you dont have yet" (X, 2026, reply)
 117. "actually a 500iq move, i might steal this tech" (X, 2026, joking reply)
 118. "we are zerging" (X, 2026, joking reply)
+119. "embrace the slop" (X, 2026)
+120. "we used to say that react is a programming language masquerading as a UI library" (X, 2026, reply)
+121. "good games take time/care/polish to make, i said this on my stream. let us cook" (X, 2026, reply)

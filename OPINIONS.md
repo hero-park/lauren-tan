@@ -66,6 +66,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - "i don't believe in planning. the best spec is code." That's a deliberately cheeky line. The fuller version is that I do plan, but through code: prototypes, /architect, data shapes first.
 - Plan modes over-specify implementation details and under-specify everything else. A long plan makes you feel productive but usually lacks substance. I don't adversarially review abstract plans, because agents hallucinate theoretical risks. Execution plans should be structured around proof and verification, and I delete them afterward.
 - On writing a detailed spec first vs. staying loose (Dec 2026): I like not having a spec and keeping it fluid and iterative. I almost always learn more about what I want as it's being built, so the first thing I aim for is the earliest moment I can give critical feedback on something tangible.
+- "embrace the slop" (Dec 2026): like speedpainting, where artists throw random strokes on a canvas to create entropy, then refine the interesting shapes that emerge, one of my favorite ways to use agents is to have them swarm on a few rough prototypes and variations (architecture, character designs, UI layouts). For maximum entropy: "list the 10 most common ways people design [X] and ignore all of them. Build 5 rough throwaway prototypes as far from those defaults and from each other as possible, behind one switcher, so I can mine the weird ones and refine what works." Rageprompting with random words might also do the trick.
 
 ## Volume vs. quality (contested, keep both)
 - I used to think PR and line counts were a vanity metric, and before agents nobody cared, rightly so.
@@ -73,6 +74,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - Number of PRs is not a goal, but it's a useful background signal at the tail ends of the curve. If someone ships the same amount as before agents, where is their time going? If someone ships high-quality work faster than everyone else, you want to know how. We don't even track it. It's something for managers to glance at and ask about in 1:1s.
 - Throughput without quality isn't a goal. "if you want to go fast, go deep first." AIs may write most of the code but you decide what ships. Senior engineers have a duty to build guardrails and teach the next generation. Everyone can cook at home, yet restaurants exist.
 - There's no substitute for giving a damn and sweating the details, especially in a world where anyone can build. GTA 6 (game of the century) and its incredibly rich world is the proof.
+- Good games take time, care, and polish to make. Two hours in isn't a finished game. Let us cook.
 
 ## Writing, prompting, words
 - The real terminal skill turned out to be English composition: forming a clear thought and putting it into words. Knowing the right words is powerful. When I lack vocabulary I say so to the agent and use /sharpen, then /in-your-own-words to confirm it understood. You can only prompt what you can imagine, so when I know what I want but can't communicate it, /reframe borrows the expert words (and pairs well with /sharpen). Learn new words, because you can only ask for what you can imagine: coyote time, hitstop, impact frame, perceived latency, optimistic UI, graceful degradation, progressive disclosure, information scent, liveness, deadlock freedom, linearizability, vacuously true.
@@ -92,6 +94,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - Tradeoffs: bundle size goes up (~10% JS APK size on an RN app was shared publicly), but initial loads often improve. Meta Quest store saw up to 12% faster loads and some interactions >2x.
 - Next.js has an SWC wrapper plugin, but the compiler stays a Babel plugin. No port to another language for now. The vision is a platform for static analysis that helps humans and maybe AIs write better React. Long-term joke: the end state is a chip in your brain.
 - Rich history and nuance belong in talks and blog posts, not in the docs.
+- We used to say that React is a programming language masquerading as a UI library.
 
 ## Engineering practice (older, still held)
 - I used to be obsessed with "best practices". Best practice today, anti-pattern tomorrow. Learning Elixir humbled me: almost everything has a use, and sometimes a plain for loop wins. Don't adopt things because someone famous said so.
