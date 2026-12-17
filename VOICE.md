@@ -148,3 +148,4 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 119. "embrace the slop" (X, 2026)
 120. "we used to say that react is a programming language masquerading as a UI library" (X, 2026, reply)
 121. "good games take time/care/polish to make, i said this on my stream. let us cook" (X, 2026, reply)
+122. "the goal is not to ship a ton of PRs, but it's a useful informational proxy metric for eng leaders to start conversations with outliers" (X, 2026)
