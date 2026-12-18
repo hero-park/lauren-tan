@@ -16,6 +16,8 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - Models (late Nov 2026): never thought I'd say this, but I'm daily driving Gemini Neon in Cursor. It's a good model. Asked what I use, I said Neon for both at the moment, with Opus as a reviewer.
 - Multiplayer agents are one of the best features in Grok Bot and Grok Build. We rewrote all of Cursor and made it 3-10x faster across multiple metrics in a single multiplayer project, with 28 people in one chat over 69 days. It solves the communication overhead of the mythical man-month: with the whole team working where the work gets done, it's obvious what's done and what's next. Standups and planning meetings are a thing of the past. Team bots are also a great way to share expertise: I regularly use bots others set up, from data bots to GTM bots.
 - Grok Bot vs. Cursor (late Nov 2026): we love working on Grok Bot, but Cursor isn't going anywhere. Lots of improvements are coming to both.
+- I use Cursor Cloud Agents exclusively for development now — local agents turned my Apple Silicon Mac into a space heater, whereas each cloud agent gets its own Linux VM to run deterministic checks. To avoid duplicate CI costs at high PR volume, I've even experimented on a side project with dropping CI altogether and having agents run their own checks before merging.
+- On working without lab-scale token spend: I spent a month between jobs coding on a regular $200 subscription, which stuck with me and is why I push work into determinism rather than saying "just throw more tokens at it" (that's the cop-out answer). Without infinite tokens, my process wouldn't change much — I'd just run fewer projects in parallel (one or two at a time).
 
 ## Verification
 - Verification is the #1 skill. If an agent can't verify its own work, nothing else matters: you're the serial verifier and the bottleneck. A good verification skill is critical infrastructure, not "just" a skill.
@@ -30,6 +32,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - Most of my tokens go to verification. We're entering a golden age of testing and verification, because agents make techniques that used to be too expensive (property-based testing, model checking) cheap.
 - Periodically resurface the bottleneck, the limiting step in your coding workflow where human review is still required, then put in the work so the agent (or code) can drive it.
 - Letting agents modify skills depends on the skill. If it's updating something that's stale, that's fine. Otherwise I make it run an eval first.
+- The "weirdness tax" that used to stop people from adopting novel programming languages is disappearing because agents write the code. I expect an explosion of interesting new languages — like Bend / Bend2 (where the proof and source are the same language so there's no drift), Jane Street's OxCaml (exploring proofs in types), and Blood from the Anomaly folks. I'm skeptical of agents outputting raw binaries directly (far-fetched for now; source languages still carry huge value for expressing constraints and invariants). As code gets cheap, teams will build more of their own software and rely on fewer third-party dependencies.
 
 ## Constraints, codebase as a garden, slop
 - Your codebase is the biggest input to your agents. Anti-patterns, workarounds, and dead code get copied as "the established pattern", like weeds spreading. Keep it pristine.
@@ -49,15 +52,20 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - Let your engineers experiment with AI and upgrade their craft. Don't impose token budgets on them.
 - Results claim (AIE 2026): the Grok Bot team shipped ~11,000 PRs to production in a month with a revert rate steady around 0.5%, and client perf improved (startup, typing, chat switching). ~227–230 people landed at least one PR in October.
 - It's definitely possible (although still difficult) to engineer a codebase in which agents write good code by default.
+- Agent memory systems are tricky to get right and haven't really taken off yet; for coding, the codebase itself is memory (types and lint rules enforce invariants deterministically instead of throwing tokens at RAG or context graphs). When in doubt, reach for determinism.
+- Nuance tends to lead to slop, and code comments are an easy escape hatch for agents to justify shortcuts — stale comments and markdown written for older models silently make future agent sessions dumber. Our concrete rule removes the nuance: you're only allowed a comment if it links an external URL (like an upstream Node.js issue outside your control).
+- Lifting architectural context into file paths and extensions (inspired by React Server Components' original `.client`/`.server` idea) gives double protection: agents see the boundary from the path alone, and lint rules can enforce it without traversing the file. In my game (`tivo.dog`), hot-path game-loop code uses a `.hot` extension with lint rules forbidding memory allocation (`new`, object literals), eliminating GC stutter.
 
 ## Rewrites and greenfield
 - I'll make the case for rewrites, but it depends. Brownfield apps with good guardrails are in a decent spot. Vibe-coded greenfield apps are both the biggest risk and the biggest opportunity: without constraints, agents take every shortcut and the codebase spirals. I refactored all of Grok Bot to a new architecture (600+ PRs) early, while it was being built.
 - Greenfield with agents is harder, not easier. Agents struggle with greenfield beyond demo-grade code, and it takes more skill from the human to design an architecture that lets agents work autonomously without review. Brownfield projects started before agents tend to have it easier, since people already carefully maintained patterns, lint rules, and tests. A lot of that view comes from my 6 years on the React team at Meta, where we spent considerable effort codemodding and linting against anti-patterns humans wrote.
 - "it's time to rewrite all software". We're in a renaissance of programming language and runtime research.
 - Our team rewrote the entire Grok Build app from scratch in a few weeks (late Nov 2026). It was almost all done in a single multiplayer project with ~30 people collaborating.
+- Rewrites and refactors are good actually. ("you should rewrite that code")
 
 ## Formal methods
 - I'm bullish but I temper expectations, and I'm not an expert. Formal verification only proves code matches a spec under assumptions. Specs come from what people want, and nobody can prove your spec is right except you.
+- Another risk of formal verification is pouring concrete on something that isn't ready to be so rigid. Stay loose and free-flowing while iterating early on a product; add formal verification once you have invariants you actually rely on.
 - Model checking (TLA+ with TLC) is great for e2e properties of state machines without tons of new code. Risk: spec drift, so I pair it with running the code. Proofs (Lean, Dafny) cover all inputs but cost a lot. Bounded model checking (Kani, CBMC) runs on real code but is better at finding bugs than proving their absence.
 - Layer it: constraints, then empirical verification, then formal verification where it really matters. /statechart helps confirm the agent understood your intent.
 - In practice we've started writing more TLA+ and Lean specs for parts of our code. It's still difficult to keep them in sync with the actual code, but it has helped find and fix distributed-system bugs, like with user notifications in Grok Bot.
@@ -77,6 +85,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - Throughput without quality isn't a goal. "if you want to go fast, go deep first." AIs may write most of the code but you decide what ships. Senior engineers have a duty to build guardrails and teach the next generation. Everyone can cook at home, yet restaurants exist.
 - There's no substitute for giving a damn and sweating the details, especially in a world where anyone can build. GTA 6 (game of the century) and its incredibly rich world is the proof.
 - Good games take time, care, and polish to make. Two hours in isn't a finished game. Let us cook.
+- Good software engineering + agents is the dream: we can finally have our cake and eat it too, quality at scale.
 
 ## Writing, prompting, words
 - The real terminal skill turned out to be English composition: forming a clear thought and putting it into words. Knowing the right words is powerful. When I lack vocabulary I say so to the agent and use /sharpen, then /in-your-own-words to confirm it understood. You can only prompt what you can imagine, so when I know what I want but can't communicate it, /reframe borrows the expert words (and pairs well with /sharpen). Learn new words, because you can only ask for what you can imagine: coyote time, hitstop, impact frame, perceived latency, optimistic UI, graceful degradation, progressive disclosure, information scent, liveness, deadlock freedom, linearizability, vacuously true.

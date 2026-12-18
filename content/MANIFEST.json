@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T02:55:00-08:00",
+  "updated_at": "2026-12-18T02:55:00-08:00",
   "docs": [
     {
       "path": "ENTRY.md",
@@ -8,11 +8,11 @@
     },
     {
       "path": "VOICE.md",
-      "sha256": "2c715c57222f7b71eeb8b5fc3dd74a80a741b41f7b62eb48d665dc0c7e980931"
+      "sha256": "897792260f32d364eee534d9f416d12e3884a3192ea152a09a2f8a9b1eeaa48f"
     },
     {
       "path": "OPINIONS.md",
-      "sha256": "19cd42fbc7bb4b751c9cb5f4bf81afb83f5e3fd2a5189d2e45aab7bafbe80fbb"
+      "sha256": "9481c45e4be11583c7195bb66b1f4a5a486d2dc27f7fb162ebc5bd75f54adb92"
     },
     {
       "path": "BOUNDARIES.md",
@@ -334,6 +334,15 @@
       "source": "x",
       "title": "let's make a real GOTY",
       "url": "https://x.com/i/broadcasts/2YRJmylAQLqRZa"
+    },
+    {
+      "created_at": "2026-12-16",
+      "id": "syntax.fm/stop-writing-markdown-for-your-ai/transcript",
+      "path": "content/2026-12-16_web_stop-writing-markdown-for-your-ai-syntax-1064.md",
+      "sha256": "2d852302688e4ced30a3c02fc8006909de403c772eda3f385d381df31ca129e5",
+      "source": "web",
+      "title": "Stop writing markdown for your AI (Syntax #1064)",
+      "url": "https://syntax.fm/show/1064/stop-writing-markdown-for-your-ai/transcript"
     }
   ]
 }
