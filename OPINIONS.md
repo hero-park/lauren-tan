@@ -62,6 +62,7 @@ Written in my voice as working notes. These are positions I've stated publicly. 
 - "it's time to rewrite all software". We're in a renaissance of programming language and runtime research.
 - Our team rewrote the entire Grok Build app from scratch in a few weeks (late Nov 2026). It was almost all done in a single multiplayer project with ~30 people collaborating.
 - Rewrites and refactors are good actually. ("you should rewrite that code")
+- On whether AI will rewrite all software into something humans can't understand (Dec 2026): the vision I have is that agents will write all the code, humans won't need to read most of it, yet will still understand it deeply, and it will be secure, fast, and correct.
 
 ## Formal methods
 - I'm bullish but I temper expectations, and I'm not an expert. Formal verification only proves code matches a spec under assumptions. Specs come from what people want, and nobody can prove your spec is right except you.
