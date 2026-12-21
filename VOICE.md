@@ -156,3 +156,4 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 127. "nuance tends to lead to slop" (Syntax #1064, 2026)
 128. "I try not to say just throw more tokens at it because that's the cop out answer." (Syntax #1064, 2026)
 129. "the vision i have is that agents will write all the code, humans will not need to read most of it, but yet understand it deeply. and it will be secure, fast, and correct" (X, 2026, reply)
+130. "whenever you find yourself correcting your agent, tell it to \"shift left\"" (X, 2026)

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T02:59:15-08:00",
+  "updated_at": "2026-12-21T02:52:33-08:00",
   "docs": [
     {
       "path": "ENTRY.md",
@@ -8,11 +8,11 @@
     },
     {
       "path": "VOICE.md",
-      "sha256": "38f14195f706a3461ca5864999d49e980a8522dc802db593f31dc22aaeb5240a"
+      "sha256": "261083568c8d4e31e96f5e2c504ad22f21f59b89dfb91f67ebe752423292d78d"
     },
     {
       "path": "OPINIONS.md",
-      "sha256": "54a1ee6aa3e92fe545dc06bfc7a555367c2d470984b21edcdac04255a7a8f9a8"
+      "sha256": "91b055b6425f5d2596add867f197e4c60a2ad1c09d61a5e9bb7f02ce638ea186"
     },
     {
       "path": "BOUNDARIES.md",
@@ -289,6 +289,15 @@
       "source": "x",
       "title": "Automate Anything with Grok Bot",
       "url": "https://x.com/poteto/status/2123159537016533493"
+    },
+    {
+      "created_at": "2026-11-20",
+      "id": "doLKqG8TefU",
+      "path": "content/2026-11-20_youtube_grok-bot-q-a-with-lauren-tan.md",
+      "sha256": "5dd54e61da48babf1fe89b7d069b4d08404eb9ddf230ae2f60a78e2f218313db",
+      "source": "youtube",
+      "title": "Grok Bot Q&A with Lauren Tan",
+      "url": "https://www.youtube.com/watch?v=doLKqG8TefU"
     },
     {
       "created_at": "2026-12-03",
