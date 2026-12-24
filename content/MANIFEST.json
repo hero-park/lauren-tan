@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T02:52:33-08:00",
+  "updated_at": "2026-12-24T02:58:00-08:00",
   "docs": [
     {
       "path": "ENTRY.md",
@@ -8,11 +8,11 @@
     },
     {
       "path": "VOICE.md",
-      "sha256": "261083568c8d4e31e96f5e2c504ad22f21f59b89dfb91f67ebe752423292d78d"
+      "sha256": "70b7d44eee4826d33a121133bb4fd42f369571193d411749469e972775a37dc7"
     },
     {
       "path": "OPINIONS.md",
-      "sha256": "91b055b6425f5d2596add867f197e4c60a2ad1c09d61a5e9bb7f02ce638ea186"
+      "sha256": "ac05ac6d625e7a4e31f5fbcc1c39aef96709ce8ac7fa5721e634a190b0011fcc"
     },
     {
       "path": "BOUNDARIES.md",
@@ -316,6 +316,15 @@
       "source": "x",
       "title": "Chatting software factories with Lauren Tan",
       "url": "https://x.com/i/broadcasts/2JQpXzoKkleqbm"
+    },
+    {
+      "created_at": "2026-12-11",
+      "id": "7_kbBlaCQ9k",
+      "path": "content/2026-12-11_youtube_software-factories-the-future-of-engineering-and-mindset.md",
+      "sha256": "a49f938775d21d39d9784de0408fa1fd8b83254c73cae877ac1aa9b56d279c1f",
+      "source": "youtube",
+      "title": "Software factories, the future of engineering, and mindset with Lauren Tan",
+      "url": "https://www.youtube.com/watch?v=7_kbBlaCQ9k"
     },
     {
       "created_at": "2026-12-13",
