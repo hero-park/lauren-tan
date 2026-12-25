@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T02:58:00-08:00",
+  "updated_at": "2026-12-25T02:56:00-08:00",
   "docs": [
     {
       "path": "ENTRY.md",
@@ -8,11 +8,11 @@
     },
     {
       "path": "VOICE.md",
-      "sha256": "70b7d44eee4826d33a121133bb4fd42f369571193d411749469e972775a37dc7"
+      "sha256": "8c773c9329c4643a39fa95ad10dd226fb13e2122ec6e2faec31099729aad6140"
     },
     {
       "path": "OPINIONS.md",
-      "sha256": "ac05ac6d625e7a4e31f5fbcc1c39aef96709ce8ac7fa5721e634a190b0011fcc"
+      "sha256": "66ac3f3d42e5253fd8bb08a5a6f20e085b8480587d5c8123c0dcac8568cb3a4a"
     },
     {
       "path": "BOUNDARIES.md",
@@ -217,6 +217,15 @@
       "source": "youtube",
       "title": "Live session on trusting coding agents / Grok Bot",
       "url": "https://www.youtube.com/watch?v=Cmoh-yR-usA"
+    },
+    {
+      "created_at": "2026-08-13",
+      "id": "A63sedG-p5Q",
+      "path": "content/2026-08-13_youtube_are-agents-about-to-replace-software-engineering-with.md",
+      "sha256": "682081951c3d7dc7d2f936eba99828fee1a690a91b717391239cb8b718ef5836",
+      "source": "youtube",
+      "title": "Are Agents About to Replace Software Engineering? (with Roshan Sadanani)",
+      "url": "https://www.youtube.com/watch?v=A63sedG-p5Q"
     },
     {
       "created_at": "2026-08-24",

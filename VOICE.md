@@ -159,3 +159,4 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 130. "whenever you find yourself correcting your agent, tell it to \"shift left\"" (X, 2026)
 131. "it's better to see this as an opportunity to use agents in a maximal way for good: rewriting all of the world's software to be of a much higher quality. this will require new languages, much more focus on software testing and verification, and lots of agents to help us" (X, 2026)
 132. "but the tractors are built with alien tech" (X, 2026, joking reply)
+133. "sometimes you need to build the same thing a hundred times before you really figure out what the core of it is" (X, 2026)
