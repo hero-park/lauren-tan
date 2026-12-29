@@ -160,3 +160,6 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 131. "it's better to see this as an opportunity to use agents in a maximal way for good: rewriting all of the world's software to be of a much higher quality. this will require new languages, much more focus on software testing and verification, and lots of agents to help us" (X, 2026)
 132. "but the tractors are built with alien tech" (X, 2026, joking reply)
 133. "sometimes you need to build the same thing a hundred times before you really figure out what the core of it is" (X, 2026)
+134. "i think in 2027 you will probably only need these 3 elemental ones so your agents can work more autonomously" (X, 2026)
+135. "yeah I “shift as far left as possible” a lot so the o ly skills i have left are just teaching agents how to make decisions on my behalf" (X, 2026, reply)
+136. "it's very light on skills and unstructured text. instead, there's a ton of mechanical enforcement and extreme Shift Lefts" (X, 2026)
