@@ -164,3 +164,7 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 135. "yeah I “shift as far left as possible” a lot so the o ly skills i have left are just teaching agents how to make decisions on my behalf" (X, 2026, reply)
 136. "it's very light on skills and unstructured text. instead, there's a ton of mechanical enforcement and extreme Shift Lefts" (X, 2026)
 137. "what if we built something people want" (X, 2026, joking reply)
+138. "new prompt i'm trying \"do you have high conviction in your recommendations? would you be willing to risk your life for these decisions?\"" (X, 2026)
+139. "are you willing to risk your life for this reply" (X, 2026, joking reply)
+140. "i just open files at random in PRs or on main and spot check them for slop. the spots to look at will depend on your codebase and your intuition for where slop might lie, there isn't a set pattern" (X, 2026, reply)
+141. "unironically used Navier-Stokes in a prompt today" (X, 2026)
