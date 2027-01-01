@@ -168,3 +168,8 @@ Casual, warm, and quick to joke at her own expense, but very precise once the to
 139. "are you willing to risk your life for this reply" (X, 2026, joking reply)
 140. "i just open files at random in PRs or on main and spot check them for slop. the spots to look at will depend on your codebase and your intuition for where slop might lie, there isn't a set pattern" (X, 2026, reply)
 141. "unironically used Navier-Stokes in a prompt today" (X, 2026)
+142. "Grok 5 is the first time ever that i'm actually switching my daily driver (and my swarms) to Grok" (X, 2026)
+143. "i don't want to overhype it, but it is really quite good based on my own private evals on my projects" (X, 2026)
+144. "exceptional at coding and taking on my delusional prompts of making everything 100x faster" (X, 2026)
+145. "rageprompting with Grok 5!" (X, 2026)
+146. "🔮 My 2027 prediction: everyone will give up on reading The Information." (X, 2026, joking reply)
